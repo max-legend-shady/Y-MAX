@@ -62,7 +62,7 @@ Current version: **2.0.0 — DEPTH UNLOCKED**
 
 Y-MAX includes the following files and folders. Folders not present in the repository are automatically created when `y_max.py` runs.
 
-```text
+```
 Y-MAX/
 ├── input/
 │   ├── images/
@@ -116,7 +116,7 @@ Y-MAX/
 6. **Choose files:** enter file numbers separated by commas, or enter `all` to select every supported file found.
 7. **Analyse:** wait for processing to finish and review the results and statistics.
 
-For RGB-D images, Y-MAX automatically matches colour and depth files using their filenames. For example, `tum_person_01_color.png` must have a matching `tum_person_01_depth.png` file.
+For RGB-D images, Y-MAX automatically matches colour and depth files using their filenames. For example, `test_color.png` must have a matching `test_depth.png` file.
 
 ### Navigation and controls
 
@@ -148,9 +148,9 @@ In RGB-D image mode, Y-MAX searches for matching colour and depth files. Both fi
 
 For example:
 
-```text
-tum_person_01_color.png
-tum_person_01_depth.png
+```
+test_01_color.png
+test_01_depth.png
 ```
 
 The two files are treated as one RGB-D image pair. During file selection, both filenames are displayed together.
