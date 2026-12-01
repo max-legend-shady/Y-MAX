@@ -2,7 +2,7 @@
 
 Notable changes to Y-MAX are documented here. This file records released functionality; planned features are not presented as implemented. Newest releases go at the top, previous release history stays intact.
 
-## [2.0.0] — DEPTH UNLOCKED
+## [2.0.0] — Codename: DEPTH UNLOCKED
 
 ### Added
 - RGB-D image-pair analysis using aligned colour images and 16-bit depth PNG files.
@@ -75,5 +75,7 @@ Notable changes to Y-MAX are documented here. This file records released functio
 ## Planned updates
 
 -  **[2.1.0] — Live feeds:** Live analysis of images/video received from cameras connected to your system.
+
+-  **[2.2.0] — 3D Maps:** Rendering of interactive 3D maps for RGBD detections
 
 *Note: These are development targets, not implemented features. Their scope may change.*
